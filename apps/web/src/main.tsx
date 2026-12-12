@@ -23,7 +23,7 @@ function usePath() {
   }, []);
   return { path, go: (next: string) => { if (next !== path) history.pushState({}, '', next); setPath(next); } };
 }
-function Brand() { return <div className="brand"><span><Grid2X2 size={21}/></span><strong>POS Eye</strong></div>; }
+function Brand() { return <div className="brand"><img src="/lime-pos-eye-logo.png" alt="POS Eye"/><strong>POS Eye</strong></div>; }
 
 function Login({ go, setup }: { go: (path: string) => void; setup: boolean }) {
   const action = useAction('');

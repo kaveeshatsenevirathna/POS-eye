@@ -22,7 +22,7 @@ small,p { color: var(--muted); }
 small { font-size: .77rem; }
 p { font-size: .9rem; }
 .brand { display: flex; align-items: center; gap: .6rem; color: #f4f8ef; font-size: 1.4rem; letter-spacing: -.065em; }
-.brand > span { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 9px; background: var(--accent); color: #192319; }
+.brand img { width: 42px; height: 42px; object-fit: contain; }
 .workspace { min-height: 100vh; display: grid; grid-template-columns: 244px minmax(0, 1fr); background: var(--canvas); }
 .sidebar { background: #191e19; color: #e4e9df; padding: 1.2rem .9rem .75rem; position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; overflow: auto; z-index: 4; }
 .side-top { padding: .2rem .35rem 1.3rem; display: flex; align-items: center; justify-content: space-between; }
